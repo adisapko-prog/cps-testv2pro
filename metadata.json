@@ -1,0 +1,6 @@
+{
+  "name": "CPS Test & Live Leaderboard",
+  "description": "Test your Clicks Per Second (CPS) in real-time and compete globally with an online, real-time leaderboard, live activity feeds, and historical ranking statistics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
